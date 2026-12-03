@@ -1,10 +1,10 @@
 # Генератор index.html: одежда для котика с доставкой на дом по Белграду.
 # Магазины: Pet Market (petmarket.rs) и Premium Pet (premiumpet.rs).
 # Стили и скрипты берутся из шаблона страницы WB (../odezhda-dlya-kotika/template.html).
-# Данные со страниц магазинов 02.12.2026. Курс: средний курс НБС на 02.12.2026 (курсовая листа № 230).
+# Данные со страниц магазинов 02.12.2026 (Be Nordic Sand — 03.12.2026). Курс: средний курс НБС на 03.12.2026 (курсовая листа № 231).
 import html
 
-RATE = 108.3134  # RSD за 1 $
+RATE = 108.7308  # RSD за 1 $
 E = html.escape
 PM = "https://petmarket.rs/psi/odeca-za-pse/dukserice-i-dzemperi/"
 PP = "https://premiumpet.rs/psi/odeca-za-pse/"
@@ -61,8 +61,8 @@ WARM = [
       alts=["Красный свитер Trixie Kenton на манекене", "Чёрный свитер Kenton", "Синий свитер Kenton", "Серый свитер Kenton", "Серо-коричневый свитер Kenton", "Вязка косами крупным планом", "Высокий ворот", "Лямка вокруг задней лапы"]),
  dict(k="sand", n=4, shop="Pet Market", badge=("Застёжка-липучка", "soft"), ok="✓ Подойдёт",
       name="Trixie Be Nordic Flensburg, толстовка с капюшоном", sr="Trixie: Dukserica za pse sa kapuljačom Be Nordic Sand",
-      price=1570, size="XS, 30 cm", dims="шея 32 · обхват 40 · длина спинки 30 см",
-      why="Обхват 40 см, запас 7 см к груди котика. Горло 32 см, свободно для шеи 25 см. Спинка 30 см, на 3 см короче, чем у котика. Липучка на животе: толстовку не надо натягивать через голову.",
+      price=1470, size="XS, 27 cm", dims="шея 28 · живот 36 · длина спинки 27 см",
+      why="В таблице Trixie два размера XS, брать меньший — «XS, 27 cm». Обхват живота 36 см и горло 28 см: на 3 см больше груди (33) и шеи (25) котика. Спинка 27 см, на 6 см короче, чем у котика. У «XS, 30 cm» (1 570 RSD) спинка длиннее, но живот 40 и горло 32 — на 7 см больше мерок, горло будет свободным, а его, в отличие от живота, липучкой не подтянешь. Липучка на животе: толстовку не надо натягивать через голову.",
       facts=[("Материал", "хлопок и полиэстер, мягкая начёсанная изнанка"), ("Тепло", "1 из 4 по шкале Trixie"), ("Как надевать", "липучка на животе, капюшон на кнопке")],
       colors=[("песочный", PM + "trixie-dukserica-za-pse-sa-kapuljacom-be-nordic-sand.html")],
       alts=["Песочная толстовка Flensburg на манекене", "Собака в песочной толстовке на причале", "Надпись и якорь на спине", "Толстовка, вид спереди"]),
@@ -189,7 +189,7 @@ BODY = '''<body>
 
 <footer>
   <div class="wrap">
-    <p>Курс: 1 $ = {{RATE}} RSD, средний курс Национального банка Сербии на 02.12.2026 (курсовая листа № 230). Взят из <a href="https://kurs.resenje.org/api/v1/currencies/usd/rates/2026-12-02" target="_blank" rel="noopener">kurs.resenje.org</a>, сверить можно на <a href="https://www.nbs.rs/" target="_blank" rel="noopener">nbs.rs</a>.</p>
+    <p>Курс: 1 $ = {{RATE}} RSD, средний курс Национального банка Сербии на 03.12.2026 (курсовая листа № 231). Взят из <a href="https://kurs.resenje.org/api/v1/currencies/usd/rates/2026-12-03" target="_blank" rel="noopener">kurs.resenje.org</a>, сверить можно на <a href="https://www.nbs.rs/" target="_blank" rel="noopener">nbs.rs</a>.</p>
     <p>Цены, размеры, наличие, условия доставки и фото взяты с <a href="https://premiumpet.rs/psi/odeca-za-pse" target="_blank" rel="noopener">premiumpet.rs</a> и <a href="https://petmarket.rs/psi/odeca-za-pse/dukserice-i-dzemperi.html" target="_blank" rel="noopener">petmarket.rs</a> 2 декабря 2026 года.</p>
   </div>
 </footer>
